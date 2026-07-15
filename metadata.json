@@ -1,0 +1,6 @@
+{
+  "name": "InstaAgency AI Director",
+  "description": "Diretor Executivo da InstaAgency AI para planejar execuções de projetos com especialistas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
